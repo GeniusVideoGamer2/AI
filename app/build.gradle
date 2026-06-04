@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'tr.com.sinavyayinlari.sinavdigitalai'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'tr.com.sinavyayinlari.sinavdigitalai'
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
